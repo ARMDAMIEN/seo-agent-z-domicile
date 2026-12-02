@@ -745,15 +745,18 @@
     "title": "Créer /coiffeur-a-domicile-rennes (Phase 3 — Scale géographique, ville suivante après Strasbourg)",
     "description": "Règle de cadence du pipeline de contenu déclenchée : aucune tâche create_seo_page n'a été ajoutée depuis le 18/11/2026 (Strasbourg, PR #144) — plus de 7 jours. La ligne SEO_TRACKER.md 'Scale géographique (Toulouse, Nantes, Lille...)' reste 🟢 À faire : Toulouse (14/10/2026, PR #140), Nantes (30/10/2026, PR #141), Lille (04/11/2026, PR #142), Nice (11/11/2026, PR #143) et Strasbourg (18/11/2026, PR #144) sont déjà livrées à raison d'une ville/semaine ; Rennes et Montpellier restent. Rennes est la ville suivante dans la séquence. IMPORTANT : les lignes S2 (coiffeur Bordeaux), S4 (esthéticienne Lyon) et S6 (esthéticienne Bordeaux), elles aussi encore 🟢 À faire dans SEO_TRACKER.md, ne doivent PAS faire l'objet d'une nouvelle tâche create_seo_page : l'investigation bloquée task_20260819172835_kwkwuv a confirmé que ces 3 pages sont déjà en ligne sur master depuis des mois et que seul le SEO_TRACKER.md est désynchronisé (décision humaine en attente sur ces 3 lignes). Aucune requête contenant 'rennes' n'apparaît dans les impressions GSC du 30/10 au 26/11/2026 — priorité medium (action de rollout planifié, pas une opportunité de demande montante mesurée ce mois-ci). Exécution : lire en priorité src/app/zh-marketing/coiffeur-lyon/ ou coiffeur-bordeaux/ dans ANGULAR-ZH pour copier la structure (composant, appel SeoService pour title/description, données structurées @graph Service+BreadcrumbList+FAQPage, route dans app-routing.module.ts, entrée sitemap.xml, entrée prerender-routes.txt) — c'est le même modèle que Toulouse/Nantes/Lille/Nice/Strasbourg. H1 : 'Coiffeur à Domicile à Rennes — Réservez en ligne'. FAQ locale à inclure : 'Combien coûte un coiffeur à domicile à Rennes ?' — répondre par une fourchette de prix UNIQUEMENT si une fourchette déjà utilisée pour une ville de taille comparable existe dans le repo (réutiliser exactement les mêmes valeurs) ; sinon ne pas inventer de montant et formuler la réponse sans chiffre, en renvoyant vers la prise de contact pour un devis. Ne pas inventer de nom de quartier non vérifiable : si aucune liste de quartiers Rennes n'existe déjà dans le repo ou AGENT_SEO_CONTEXT.md, rester volontairement générique sur 'centre-ville de Rennes' plutôt que de citer des quartiers non confirmés. CTA : 'Réserver un coiffeur à domicile à Rennes'. Une fois la page livrée et mergée, ne PAS marquer toute la ligne 'Scale géographique' du SEO_TRACKER.md comme ✅ Fait (Montpellier reste à livrer) — c'est au relecteur de mettre à jour la note de cette ligne pour y ajouter Rennes à la liste des villes livrées, en conservant le statut 🟢 À faire tant que Montpellier n'est pas fait.",
     "priority": "medium",
-    "status": "todo",
+    "status": "in_review",
     "dedup_key": "create_seo_page:/coiffeur-a-domicile-rennes",
     "target_url": "/coiffeur-a-domicile-rennes",
     "completed_at": null,
     "completed_by_run": null,
     "commit_sha": null,
     "commit_urls": null,
-    "notes": null,
-    "blocked_reason": null
+    "notes": "Page locale /coiffeur-a-domicile-rennes creee sur la branche seo/create-seo-page-coiffeur-a-domicile-rennes, calquee sur coiffeur-strasbourg (composant + CSS byte-identique, SeoService avec canonical, structured data @graph Service + BreadcrumbList + FAQPage 14 questions, route, app.module, sitemap.xml, prerender-routes.txt). Build production OK : 24 routes prerendues (23 avant), title/canonical/H1 et JSON-LD verifies dans le HTML prerendu, 4 liens internes entrants (accueil x2, page Strasbourg x2). Aucun montant propre a Rennes : le tableau pricingReference est byte-identique a celui de Nice/Strasbourg (Paris/Lyon/Bordeaux uniquement) ; quartiers = quartiers officiels de Rennes et communes de Rennes Metropole.",
+    "blocked_reason": null,
+    "pr_url": "https://github.com/ARMDAMIEN/ANGULAR-ZH/pull/145",
+    "pr_number": 145,
+    "submitted_at": "2026-12-02T00:00:00.000Z"
   },
   {
     "id": "task_20261129090000_efpms7",
