@@ -806,5 +806,23 @@
     "submitted_at": "2026-12-07T01:41:36.000Z",
     "merged_at": "2026-12-07T03:06:11.000Z",
     "review_decision": "merged"
+  },
+  {
+    "id": "task_20261223011331_pro01",
+    "created_at": "2026-12-23T01:13:31.000Z",
+    "created_by_run": "2026-12-23",
+    "type": "investigation",
+    "title": "Page profil pro /pro/estheticienne-diplomee-joy-beauty-institut-joyceane-34 : 0% CTR malgré position 11,5",
+    "description": "Données GSC du 23/11/2026 au 20/12/2026 (28 jours) : la page https://www.z-domicile.fr/pro/estheticienne-diplomee-joy-beauty-institut-joyceane-34 génère 41 impressions, 0 clic, CTR 0%, position moyenne 11,5. Elle est donc déjà bien positionnée mais ne convertit aucun clic. Cause probable identifiée dans le code : src/app/pages/fiche-resa/fiche-resa.component.ts, méthode updateSeo() (lignes ~201-213), génère le titre uniquement via la chaîne '${title} | Réserver sur Z-Domicile' où title = activityDetails.activityTitle (texte saisi par le professionnel lui-même), et la description retombe sur un texte générique \"Réservez ${title} à domicile sur Z-Domicile. Consultez le profil, les prestations et réservez en ligne.\" quand activityDesc est vide. Aucune ville ni différenciateur géographique n'apparaît dans le title, ce qui peut rendre le snippet peu engageant dans les SERP comparé aux pages locales dédiées. Ce schéma de génération est commun à TOUTES les pages /pro/:slug (route définie dans app-routing.module.ts : path 'pro/:slug' vers FicheResaComponent), donc le problème est potentiellement systémique et pas limité à ce seul professionnel. Action demandée à un humain : (a) décider si le title/description template doit systématiquement inclure la ville et le métier (ex: si un champ ville existe sur activityDetails), et/ou (b) vérifier via GSC combien d'autres pages /pro/:slug présentent un schéma similaire de 0% CTR à bonne position en filtrant sur le préfixe pro/. Ne pas modifier le contenu métier du professionnel (activityTitle/activityDesc) qui lui appartient — seul le template générique peut être changé. Aucune tâche existante ne couvre ce cas (vérifié par dedup_key contre data/tasks.json, toutes statuts non-done inclus).",
+    "priority": "medium",
+    "status": "todo",
+    "dedup_key": "investigation:pro-profile-meta-generic",
+    "target_url": "/pro/estheticienne-diplomee-joy-beauty-institut-joyceane-34",
+    "completed_at": null,
+    "completed_by_run": null,
+    "commit_sha": null,
+    "commit_urls": null,
+    "notes": null,
+    "blocked_reason": null
   }
 ]
