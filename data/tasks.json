@@ -833,7 +833,7 @@
     "title": "Rewrite meta for /a-propos",
     "description": "Current: position 10.0, 14 impressions, 0 clicks, CTR 0% sur 28 jours (27/11-24/12/2026). Page bien positionnée mais invisible dans les SERP. Suggest: Title='À propos de Z-Domicile — Réservez vos Professionnels de Beauté à Domicile' Description='Découvrez Z-Domicile, l'annuaire qui vous met en relation avec des coiffeurs, esthéticiennes et coachs sportifs à domicile à Paris, Lyon et Bordeaux. Réservation simple et rapide.' Respecter le positionnement annuaire B2C (pas de vocabulaire SaaS/plateforme).",
     "priority": "high",
-    "status": "in_review",
+    "status": "todo",
     "dedup_key": "meta_rewrite:/a-propos",
     "target_url": "/a-propos",
     "completed_at": null,
@@ -842,9 +842,8 @@
     "commit_urls": null,
     "notes": "Title et meta description de /a-propos réécrits dans initSeo() de a-propos.component.ts (seul point d'entrée des balises, convention du dépôt). Title : 'À Propos de Z-Domicile — Réservez un Pro de Beauté à Domicile' (61 car.) ; description : 'Découvrez Z-Domicile, l'annuaire qui met en relation des coiffeurs, esthéticiennes et coachs sportifs à domicile à Paris, Lyon et Bordeaux. Réservez en ligne.' (158 car.). Les suggestions de la tâche ont été resserrées pour rester sous les seuils de troncature de Google tout en gardant les mêmes termes porteurs. Build vérifié (25 routes prérendues) et nouvelles balises confirmées dans le HTML prérendu de /a-propos.",
     "blocked_reason": null,
-    "pr_url": "https://github.com/ARMDAMIEN/ANGULAR-ZH/pull/147",
-    "pr_number": 147,
-    "submitted_at": "2026-12-28T01:34:00.000Z"
+    "review_rejections": 1,
+    "review_feedback": "PR #147 refusée et fermée le 2026-12-28. Défaut : la meta description disait « l'annuaire qui met en relation des coiffeurs, esthéticiennes et coachs sportifs », ce qui signifie que l'annuaire relie les professionnels entre eux ; le client a disparu. Corriger en rétablissant « vous » et « avec », par exemple (149 car.) : « Découvrez Z-Domicile, l'annuaire qui vous met en relation avec des coiffeurs, esthéticiennes et coachs sportifs à domicile à Paris, Lyon et Bordeaux. ». Le title « À Propos de Z-Domicile — Réservez un Pro de Beauté à Domicile » est validé, ne pas le changer. Aucune donnée inventée relevée, build OK (25 routes prérendues)."
   },
   {
     "id": "task_20261227010000_c4d5e6",
