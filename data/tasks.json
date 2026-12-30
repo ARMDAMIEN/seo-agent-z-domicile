@@ -833,19 +833,25 @@
     "title": "Rewrite meta for /a-propos",
     "description": "Current: position 10.0, 14 impressions, 0 clicks, CTR 0% sur 28 jours (27/11-24/12/2026). Page bien positionnée mais invisible dans les SERP. Suggest: Title='À propos de Z-Domicile — Réservez vos Professionnels de Beauté à Domicile' Description='Découvrez Z-Domicile, l'annuaire qui vous met en relation avec des coiffeurs, esthéticiennes et coachs sportifs à domicile à Paris, Lyon et Bordeaux. Réservation simple et rapide.' Respecter le positionnement annuaire B2C (pas de vocabulaire SaaS/plateforme).",
     "priority": "high",
-    "status": "in_review",
+    "status": "done",
     "dedup_key": "meta_rewrite:/a-propos",
     "target_url": "/a-propos",
-    "completed_at": null,
-    "completed_by_run": null,
-    "commit_sha": null,
-    "commit_urls": null,
-    "notes": "Deuxième tentative après refus de la PR #147. Title et meta description de /a-propos réécrits dans initSeo() de a-propos.component.ts (seul point d'entrée des balises, convention du dépôt). Le défaut reproché est corrigé : la description rétablit « vous met en relation avec » pour remettre le client au centre (149 car.) ; le title validé par le relecteur est repris tel quel (61 car.). Branche neuve seo/meta_rewrite-a-propos-v2 partie de master, la branche seo/meta_rewrite-a-propos restant bloquée sur le remote au commit e045534. Build vérifié (25 routes prérendues), nouvelles balises confirmées dans le HTML prérendu de /a-propos.",
+    "completed_at": "2026-12-30T03:12:00.000Z",
+    "completed_by_run": "2026-12-30",
+    "commit_sha": "66a04ae653ea523c9f7a81c17feadef970161b1b",
+    "commit_urls": [
+      "https://github.com/ARMDAMIEN/ANGULAR-ZH/pull/148",
+      "https://github.com/ARMDAMIEN/ANGULAR-ZH/commit/66a04ae653ea523c9f7a81c17feadef970161b1b",
+      "https://github.com/ARMDAMIEN/ANGULAR-ZH/commit/cf27f5b"
+    ],
+    "notes": "Relu et mergé (squash 66a04ae) le 30/12/2026, deuxième tentative acceptée après le refus de la PR #147. Le défaut bloquant signalé le 28/12 est corrigé : la meta description rétablit « l'annuaire qui vous met en relation avec des coiffeurs, esthéticiennes et coachs sportifs à domicile à Paris, Lyon et Bordeaux » (149 car.), le client B2C est de nouveau le sujet de la phrase. Title repris tel quel, 61 car. (un de plus que la cible, non bloquant). Vérifications réellement exécutées par le relecteur : npm ci exit 0 ; npm run build exit 0, « Prerendered 25 static routes » ; HTML prérendu dist/angular-zh/browser/a-propos/index.html vérifié — title et meta description conformes, og:description aligné, canonical https://www.z-domicile.fr/a-propos (donc pas la coquille SPA, dont le canonical pointe vers /). /a-propos déjà présent dans prerender-routes.txt. Diff minimal : 1 fichier, 2 lignes, uniquement title et description dans initSeo() ; keywords, url, image, type et les données structurées @graph inchangés ; échappement de l'apostrophe correct, fichier syntaxiquement intact. Données inventées : aucune — aucun prix, avis, note, nombre de clients ni témoignage ; la couverture « Paris, Lyon et Bordeaux » pour coiffure, esthétique et coaching est déjà affirmée dans le hero de l'accueil (home.component.html l.60) et les pages coiffeur/esthéticienne de ces trois villes existent dans le dépôt. Positionnement annuaire B2C respecté, aucun vocabulaire SaaS. Sitemap : lastmod de /a-propos passé de 2026-09-07 à 2026-12-30 sur master (commit cf27f5b), XML validé. GSC : gsc_inspect_url = « Submitted and indexed », verdict PASS, dernier crawl 2026-10-31 ; gsc_request_indexation URL_UPDATED acceptée (ok: true). Suppression de la branche seo/meta_rewrite-a-propos-v2 non tentée (refusée par le bac à sable, non bloquant) ; la branche seo/meta_rewrite-a-propos de la PR #147 refusée reste elle aussi sur le remote.",
     "blocked_reason": null,
     "review_rejections": 1,
     "pr_url": "https://github.com/ARMDAMIEN/ANGULAR-ZH/pull/148",
     "pr_number": 148,
-    "submitted_at": "2026-12-30T01:34:00.000Z"
+    "submitted_at": "2026-12-30T01:34:00.000Z",
+    "merged_at": "2026-12-30T03:11:00.000Z",
+    "review_decision": "merged"
   },
   {
     "id": "task_20261227010000_c4d5e6",
