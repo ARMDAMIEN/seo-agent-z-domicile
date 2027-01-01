@@ -861,14 +861,17 @@
     "title": "Rewrite meta for /coiffeur-a-domicile-nice",
     "description": "Current: position 9.6, 5 impressions, 0 clicks, CTR 0% sur 28 jours (27/11-24/12/2026). Volume encore faible (page créée le 11/11/2026) mais position déjà proche du top 10 avec 0 clic : problème de présentation SERP. Suggest: Title='Coiffeur à Domicile Nice — Réservez en Ligne | Z-Domicile' Description='Trouvez un coiffeur ou une coiffeuse à domicile à Nice, dans votre quartier. Réservation en ligne simple et rapide, professionnels disponibles près de chez vous.' Respecter le positionnement annuaire B2C (pas de vocabulaire SaaS/plateforme).",
     "priority": "high",
-    "status": "in_progress",
+    "status": "in_review",
     "dedup_key": "meta_rewrite:/coiffeur-a-domicile-nice",
     "target_url": "/coiffeur-a-domicile-nice",
     "completed_at": null,
     "completed_by_run": null,
     "commit_sha": null,
     "commit_urls": null,
-    "notes": null,
-    "blocked_reason": null
+    "notes": "Title et meta description de /coiffeur-a-domicile-nice réécrits dans initSeo() (src/app/zh-marketing/coiffeur-nice/coiffeur-nice.component.ts). Le title abandonne le gabarit « Coiffeur à Domicile [Ville] | Réservez en Ligne | Z-Domicile » partagé par six pages villes au profit de « Coiffeur & Coiffeuse à Domicile à Nice — Déplacement Inclus », qui couvre les deux formes de requête et met en avant un bénéfice déjà publié sur la page ; la description réordonne prestation → lieu → réassurance → action en gardant l'ancrage local (Vieux-Nice, Cimiez). Aucun prix ni donnée inventée. Build vérifié (25 routes prérendues) et balises confirmées dans le HTML prérendu.",
+    "blocked_reason": null,
+    "pr_url": "https://github.com/ARMDAMIEN/ANGULAR-ZH/pull/149",
+    "pr_number": 149,
+    "submitted_at": "2027-01-01T01:34:00.000Z"
   }
 ]
