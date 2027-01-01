@@ -861,7 +861,7 @@
     "title": "Rewrite meta for /coiffeur-a-domicile-nice",
     "description": "Current: position 9.6, 5 impressions, 0 clicks, CTR 0% sur 28 jours (27/11-24/12/2026). Volume encore faible (page créée le 11/11/2026) mais position déjà proche du top 10 avec 0 clic : problème de présentation SERP. Suggest: Title='Coiffeur à Domicile Nice — Réservez en Ligne | Z-Domicile' Description='Trouvez un coiffeur ou une coiffeuse à domicile à Nice, dans votre quartier. Réservation en ligne simple et rapide, professionnels disponibles près de chez vous.' Respecter le positionnement annuaire B2C (pas de vocabulaire SaaS/plateforme).",
     "priority": "high",
-    "status": "todo",
+    "status": "in_progress",
     "dedup_key": "meta_rewrite:/coiffeur-a-domicile-nice",
     "target_url": "/coiffeur-a-domicile-nice",
     "completed_at": null,
